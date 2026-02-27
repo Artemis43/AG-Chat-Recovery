@@ -1,0 +1,13 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="120" fill="#121212"/>
+  <path d="M256 120 L370 360 H142 Z" stroke="url(#goldGradient)" stroke-width="24" stroke-linejoin="round"/>
+  <path d="M210 260 L302 260 L280 300 H232 Z" fill="url(#goldGradient)"/>
+  <circle cx="256" cy="180" r="16" fill="url(#goldGradient)"/>
+  <defs>
+    <linearGradient id="goldGradient" x1="140" y1="120" x2="370" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDE047"/>
+      <stop offset="0.5" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#B45309"/>
+    </linearGradient>
+  </defs>
+</svg>

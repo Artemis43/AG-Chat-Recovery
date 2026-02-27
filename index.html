@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AG Chat Recovery</title>
+    <link rel="icon" type="image/svg+xml" href="icon.svg?v=3">
+    <link rel="stylesheet" href="styles.css?v=3">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;500;600;800&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="brand">
+                    <img src="icon.svg" class="icon" alt="Logo">
+                    <h1>Antigravity Recovery</h1>
+                </div>
+                <p class="subtitle">RESTORE BROKEN SESSIONS</p>
+            </div>
+
+            <div class="chat-list" id="chatList">
+                <div class="loading">Scanning for broken conversations...</div>
+            </div>
+
+            <div class="sidebar-footer">
+                <button class="btn-shutdown" id="btnShutdown">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        style="margin-right: 6px;">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M18.36 6.64a9 9 0 1 1-12.73 0M12 2v10" />
+                    </svg>
+                    Shutdown Server
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="topbar" id="topbar">
+                <h2>Select a conversation to preview...</h2>
+            </header>
+
+            <div class="content-body" id="contentBody">
+                <div class="welcome-screen">
+                    <img src="icon.svg" class="huge-icon" alt="Welcome">
+                    <h3>Chat Recovery Tool</h3>
+                    <p>Select a broken conversation from the sidebar to view its contents and recover it into your IDE.
+                    </p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js?v=3"></script>
+</body>
+
+</html>
